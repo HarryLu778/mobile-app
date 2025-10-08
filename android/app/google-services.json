@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "256770365924",
+    "project_id": "ct-lotus",
+    "storage_bucket": "ct-lotus.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:256770365924:android:a5f3cd46848835704a0ff1",
+        "android_client_info": {
+          "package_name": "com.sdgroup.accountapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "256770365924-m35hmbkuecg401ash4n5ke3a1tute6nb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2N4D7Ou9UBBCKfxOdoBG50Dr-NNStVvA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "256770365924-m35hmbkuecg401ash4n5ke3a1tute6nb.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "256770365924-dq0h0jnc1m3gv6ovsagmir1st19mp63p.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.sdgroup.accountapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
