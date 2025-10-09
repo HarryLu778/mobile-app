@@ -30,7 +30,9 @@ if (keystorePropertiesFile.exists()) {
 googleServices.disableVersionCheck = true
 
 android {
-    compileSdkVersion 34
+    namespace "com.sdgroup.accountapp"
+    compileSdk 36
+    
     lintOptions {
         disable 'InvalidPackage'
         abortOnError false
@@ -38,8 +40,8 @@ android {
 
     defaultConfig {
         applicationId "com.sdgroup.accountapp"
-        minSdkVersion 21
-        targetSdkVersion 34
+        minSdkVersion flutter.minSdkVersion
+        targetSdk 34
         multiDexEnabled true
         versionCode flutterVersionCode.toInteger()
         versionName flutterVersionName

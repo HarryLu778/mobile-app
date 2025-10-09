@@ -63,6 +63,7 @@ dependencies:
   # V
   validators: ^3.0.0
   # W
+  webview_flutter: ^4.4.2
   # X
   xxtea: ^2.1.0
   flutter_svg: ^2.0.9

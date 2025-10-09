@@ -8,6 +8,7 @@ import 'package:winclub/screen/home/home.dart';
 import 'package:winclub/screen/home/store/language/language_store.dart';
 import 'package:winclub/screen/login/login.dart';
 import 'package:winclub/screen/login/store/login_store.dart';
+import 'package:winclub/screen/webview/webview_screen.dart';
 import 'package:winclub/utils/function/team_helper.dart';
 import 'package:winclub/utils/locale/app_localization.dart';
 import 'package:winclub/utils/routes/routes.dart';
@@ -89,9 +90,12 @@ class _MyAppState extends State<MyApp> with WidgetsBindingObserver {
               GlobalWidgetsLocalizations.delegate,
               GlobalCupertinoLocalizations.delegate,
             ],
-            home: (_userStore.authToken != '' && _userStore.authToken != null)
-                ? HomeScreen()
-                : LoginScreen());
+            home: const WebViewScreen()
+            // Uncomment below to restore original login flow
+            // home: (_userStore.authToken != '' && _userStore.authToken != null)
+            //     ? HomeScreen()
+            //     : LoginScreen()
+            );
       },
     );
   }
